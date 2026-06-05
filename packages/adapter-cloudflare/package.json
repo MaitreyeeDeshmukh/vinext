@@ -1,0 +1,15 @@
+{
+  "name": "@vinext/adapter-cloudflare",
+  "version": "0.0.1",
+  "description": "Cloudflare Workers deployment adapter for vinext",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/index.ts",
+  "exports": {
+    ".": { "import": "./src/index.ts" }
+  },
+  "peerDependencies": {
+    "vinext": "workspace:*"
+  },
+  "engines": { "node": ">=22" }
+}
